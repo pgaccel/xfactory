@@ -14,7 +14,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       </head>
       <body>
         <header className="topbar">
-          <strong>Catalog explorer (AG-262 test)</strong>
+          <strong>Catalog explorer (AG-262 rebased)</strong>
           <ThemeToggle />
         </header>
         {children}
